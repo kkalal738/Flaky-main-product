@@ -1,0 +1,18 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.DS_Store
+*.egg-info/
+*.log
+# FlakeHunter runtime artifacts
+.flakehunter_cache/
+findings_backup.json
+pr_comment_backup.md
+# pytest artifacts
+.pytest_cache/
+results.xml

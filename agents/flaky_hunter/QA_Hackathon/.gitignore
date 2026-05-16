@@ -1,0 +1,26 @@
+# Secrets
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# FlakeHunter artifacts
+.flakehunter_cache/
+findings_backup.json
+pr_comment_backup.md
+flakehunter.log
+results.xml
+sample_project/results.xml
+sample_project/.pytest_cache/

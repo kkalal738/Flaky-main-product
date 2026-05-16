@@ -1,0 +1,55 @@
+#01 Innovation and Creativity
+Does your agent solve a problem in a way that was not obvious? Did you combine tools or domains non-trivially?
+
+How to score high:
+
+Pick a problem your team actually suffers from every sprint
+The more specific the pain, the more innovative the solution appears
+Generic tracks produce generic agents — go narrow and deep
+Avoid (kills the score):
+
+Wrapping a prompt in a UI and calling it an agent
+Solving a problem 10 SaaS tools already solve
+No agent loop (LLM called once, result returned, nothing happens after)
+Example: "Agent that detects flaky tests by correlating failure timestamps with CI infrastructure events" scores higher than "Agent that generates test cases."
+
+#02 Technical Implementation
+Does it actually work? Is the agent architecture sound? Is the loop real or just chained prompts?
+
+How to score high:
+
+Show the agent trace live — what it decided and why
+Multi-agent architecture earns bonus points
+Tool use with retry and fallback built into the agent
+Minimum bar: one real external integration + decisions visible
+What judges look for:
+
+Agent reads its own tool output and decides the next step
+Tools selected dynamically, not hardcoded in sequence
+Agent recovers from failures (retries, heals, escalates, or stops gracefully)
+Reasoning steps visible, not a black box
+At least one live external integration (GitHub, JIRA, Playwright, real URL)
+Avoid (kills the score):
+
+Single LLM call with no loop
+Crashes or generic error on first failure
+Everything mocked or local-file only
+Pre-recorded demo output
+Key takeaway: Observable reasoning — audience sees the agent decide, not just the final answer.
+
+Combined winning formula: Narrow, painful, team-specific problem + real agentic loop with dynamic tool use + live external integration + visible reasoning trace + graceful failure handling.
+
+
+---
+
+i am participating in the hackathon and these are the criteria to store score high.
+
+so was thhing to set this upfornt before going to the hackathon.
+ 
+we will be using langfuse for agent monitoring.
+
+we will use A2A agent architeture for each agent -- take the refernce from here --/Users/akashyadav/Downloads/new-audit-agent-v3-master/audit_agent_code-2-5/audit_agent/audit_a2a --- we have to make it such that this can be resuable for other agents. so that we can save time.
+
+we should use electricSQL for live streaming.
+
+we need UI where we should be able to see what agent is doing what tool it has seletecd all the reasoing live.
